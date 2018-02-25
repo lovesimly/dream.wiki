@@ -8,5 +8,7 @@
 4. 虚引用
   PhantomReference<obj> ;垃圾回收后销毁对象，将这个虚引用加入引用队列。
 # 集合
-1. HashMap 数组+链表，扩展为原来1倍，默认16，加载因子0.75；其中Hashset内部是HashMap
-2. ConcurrentHashMap 分片，默认16片，互斥锁，内部重入锁？，get不需要锁。
+1. HashMap 数组+链表，扩展为原来1倍，默认16，加载因子0.75；
+   ConcurrentHashMap 分片，默认16片，互斥锁，内部重入锁？，get不需要锁。
+2. list:Arraylist 0.5倍， Vector 1倍
+3. set:其中Hashset内部是HashMap
