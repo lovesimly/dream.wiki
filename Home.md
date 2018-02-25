@@ -1,6 +1,6 @@
-# 1.引用类型
-1. 强引用
-  StringBuffer sb = new StringBuffer("dream"); 所指向的对象任何时候不会被系统回收，jvm宁可跑出OOM异常。
+# 1.引用类型### ## 
+### ### 1. ###  强引用
+###  StringBuffer sb = new StringBuffer("dream"); 所指向的对象任何时候不会被系统回收，jvm宁可跑出OOM异常。
 2. 软引用
   SoftReference<Object> ;不会立马回收，jvm根据当前堆情况。
 3. 弱引用
